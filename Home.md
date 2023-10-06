@@ -42,13 +42,13 @@ Instead a central framework that does not fracture the website is required.
 * Vercel runtimes
   * probably free
 
-## To do:
+## Features
 
 More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?query=is%3Aopen+sort%3Aupdated-desc
 
 ### General
-* Switch to Next.js
-* Switch to pnpm (npm is slow…)
+* Next.js
+* pnpm (npm is slow…)
 * Module packs
   * Ability to link multiple modules together
   * Combined download as ZIP file
