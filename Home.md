@@ -18,17 +18,15 @@ Instead a central framework that does not fracture the website is required.
 * (+) has prebuilt Dockerfile
 * (-) a little more complex
 
-## Frontend hosting
+## Hosting
 * Container on own server
-* * super simple
-* * combined frontend and backend
+  * super simple
+  * combined frontend and backend
 * CF Pages
   * basically free
 * Vercel
   * basically free
 * AWS S3
-
-## Backend hosting
 * Container on own server
   * super simple
   * combined frontend and backend
