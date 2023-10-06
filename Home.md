@@ -1,4 +1,8 @@
-# BBModules v2
+# BattleBit Remastered Modular API Website v2
+
+These are notes about all the things we have to think about when doing v2.  
+From this list will spawn tasks and issues.  
+This is not a list of all the things the website will have, it's just considerations.
 
 ## Framework
 [Next.js](https://nextjs.org/) (hopefully with the [T3 Stack](https://create.t3.gg/))
