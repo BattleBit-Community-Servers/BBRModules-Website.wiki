@@ -5,6 +5,11 @@ From this list will spawn tasks and issues.
 This is not a list of all the things the website will have, it's just considerations.
 
 ## Framework
+
+The framework must change for v2 since v1 is a hodgepodge of different technologies wildly thrown together.  
+Instead a central framework that does not fracture the website is required.
+
+### Next.js
 [Next.js](https://nextjs.org/) (hopefully with the [T3 Stack](https://create.t3.gg/))
 * (+) combines backend and frontend
 * (+) has fullstack typesafety (via tRPC, therefore types are always synchronized)
