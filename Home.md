@@ -1,0 +1,65 @@
+# BBModules v2
+## Framework
+[Next.js](https://nextjs.org/) (hopefully with the [T3 Stack](https://create.t3.gg/))
+* (+) combines backend and frontend
+* (+) has fullstack typesafety (via tRPC, therefore types are always synchronized)
+* (+) has lots of options for page optimization (SSG/SSR/ISG)
+* (+) has prebuilt Discord auth (via NextAuth or Lucia)
+* (+) has prebuilt Dockerfile
+* (-) a little more complex
+## Frontend hosting
+* Container on own server
+* * super simple
+* * combined frontend and backend
+* CF Pages
+* * basically free
+* Vercel
+* * basically free
+* AWS S3
+## Backend hosting
+* Container on own server
+* * super simple
+* * combined frontend and backend
+* k8s on own server (maybe via k3s)
+* Container on cloud (maybe via AWS Fargate)
+* k8s on cloud (maybe via GCP or AWS)
+* CF Workers
+* * need application-level adjustments
+* * basically free
+* AWS Lambda (via [SST](https://sst.dev/))
+* * need application-level adjustments
+* * basically free
+* Vercel runtimes
+* * probably free
+## To do:
+More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?query=is%3Aopen+sort%3Aupdated-desc
+
+### General
+* Switch to Next.js
+* Switch to pnpm (npm is slow…)
+* Module packs
+* * Ability to link multiple modules together
+* * Combined download as ZIP file
+### Frontend
+* Download count
+* * only for the creator and moderators
+* Current installation count from ModuleUsageStats
+* Ability to star modules (like on GitHub)
+* “My modules” page
+* Fix link redirects to exclude the current domain
+* Tags
+* Modules list page
+* * Put the page number in the URL
+* * Improve search
+* * Show total amount of modules
+* * Better filters
+* * Show modules in list instead of grid
+* * * maybe make this toggleable?
+* Show transitive dependencies
+* * If B depends on C, and A depends on B, then A transitively depends on C
+### Backend
+* Paginate properly via indexes (https://planetscale.com/blog/mysql-pagination)
+* Improve search
+* * maybe via MeiliSearch
+* API keys
+* * for easier update automation (eg. GitHub Actions)
