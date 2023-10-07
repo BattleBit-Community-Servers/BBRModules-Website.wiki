@@ -52,6 +52,7 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
 * Module packs
   * Ability to link multiple modules together
   * Combined download as ZIP file
+* Redis session store?
 
 ### Frontend
 * Download count
