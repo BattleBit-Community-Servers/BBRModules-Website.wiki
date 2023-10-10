@@ -73,6 +73,7 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
   * If A depends on B, and B depends on C, then A transitively depends on C
   * Download all as zip
   * Walk whole dependency tree, list each dependency only once, merge optional and required of the same dependency into a single required dependency
+* Moderator comments/warnings for modules (eg. "Violates ToS" or "Users with permissions can run abritrary code")
 
 ### Backend
 * Paginate properly via indexes (https://planetscale.com/blog/mysql-pagination)
