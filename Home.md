@@ -92,6 +92,7 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
   * Maybe Microsoft style with a list of checkboxes of dependencies
 * [ ] "Shopping Cart" sort of thing for downloading modules
   * Deduplicates modules
+  * Any download must work with `wget`
 * [ ] Moderator comments/warnings for modules (eg. "Violates ToS" or "Users with permissions can run abritrary code")
 * [ ] Ability to show/view module code on website (maybe with diff too, like for verification)
 
@@ -114,3 +115,5 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
   * Module updates should cause all modules that depend on the updated module to be re-verified against the latest version
   * Failures in specific modules should inform the uploader of the new version so they know about new incompatibilities of other modules
   * Failures in specific modules should inform the author of the depending module so they know about new incompatibilities of the new dependant module version
+* [ ] Installing modules from the runner
+  * `install MOTD` downloads and installs MOTD and its required dependencies and lists optional dependencies
