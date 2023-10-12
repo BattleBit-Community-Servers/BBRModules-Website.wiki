@@ -74,6 +74,8 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
   * Walk whole dependency tree, list each dependency only once, merge optional and required of the same dependency into a single required
 * [ ] Download module with dependencies as ZIP file
   * Maybe Microsoft style with a list of checkboxes of dependencies
+* [ ] "Shopping Cart" sort of thing for downloading modules
+  * Deduplicates modules
 * [ ] Moderator comments/warnings for modules (eg. "Violates ToS" or "Users with permissions can run abritrary code")
 
 ### Backend
