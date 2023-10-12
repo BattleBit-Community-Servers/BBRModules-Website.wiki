@@ -70,6 +70,10 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
 * [ ] Autogenerate basic warnings
   * IO access (eg. file access) -> adds tag/warning about the module accessing system resources
   * HTTP/Socket access -> adds tag/warning about the module accessing network resources
+* [ ] Admin tools
+  * Deleting a user and all their associated data
+  * Banning a user -> separate ban table only containing discord id, to comply with GDPR right to erasure
+  * Deleting a specific version of a module
 
 ### Frontend
 * [ ] Download count
