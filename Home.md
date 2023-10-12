@@ -76,7 +76,7 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
   * only for the creator and moderators
 * ~~Current installation count from ModuleUsageStats~~ no
 * [ ] Ability to star modules (like on GitHub)
-* [ ] "My modules" page
+* [ ] "My modules" page -> also accessible by other users to see all modules of a specific author
 * [ ] Fix link redirects to exclude the current domain
 * Modules list page
   * [ ] Put the page number in the URL
