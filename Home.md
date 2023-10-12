@@ -92,7 +92,7 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
   * Maybe Microsoft style with a list of checkboxes of dependencies
 * [ ] "Shopping Cart" sort of thing for downloading modules
   * Deduplicates modules
-  * Any download must work with `wget`
+  * Any download must work with `wget` and have a click to copy link somewhere
 * [ ] Moderator comments/warnings for modules (eg. "Violates ToS" or "Users with permissions can run abritrary code")
 * [ ] Ability to show/view module code on website (maybe with diff too, like for verification)
 
