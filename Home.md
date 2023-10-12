@@ -49,35 +49,36 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
 ### General
 * Next.js
 * pnpm (npm is slow…)
-* Module packs
+* [ ] Module packs
   * Ability to link multiple modules together
   * Combined download as ZIP file
-* Redis session store?
+* [ ] Better session store
+* [ ] Module tags
 
 ### Frontend
-* Download count
+* [ ] Download count
   * only for the creator and moderators
-* Current installation count from ModuleUsageStats
-* Ability to star modules (like on GitHub)
-* “My modules” page
-* Fix link redirects to exclude the current domain
-* Tags
+* [ ] Current installation count from ModuleUsageStats
+* [ ] Ability to star modules (like on GitHub)
+* [ ] "My modules" page
+* [ ] Fix link redirects to exclude the current domain
 * Modules list page
-  * Put the page number in the URL
-  * Improve search
-  * Show total amount of modules
-  * Better filters
-  * Show modules in list instead of grid
+  * [ ] Put the page number in the URL
+  * [ ] Improve search
+  * [ ] Show total amount of modules
+  * [ ] Better filters
+  * [ ] Show modules in list instead of grid
     * maybe make this toggleable?
-* Show transitive dependencies
-  * If A depends on B, and B depends on C, then A transitively depends on C
-  * Download all as zip
-  * Walk whole dependency tree, list each dependency only once, merge optional and required of the same dependency into a single required dependency
-* Moderator comments/warnings for modules (eg. "Violates ToS" or "Users with permissions can run abritrary code")
+* [ ] Show transitive dependencies
+  * jIf A depends on B, and B depends on C, then A transitively depends on C
+  * Walk whole dependency tree, list each dependency only once, merge optional and required of the same dependency into a single required
+* [ ] Download module with dependencies as ZIP file
+* [ ] Moderator comments/warnings for modules (eg. "Violates ToS" or "Users with permissions can run abritrary code")
 
 ### Backend
-* Paginate properly via indexes (https://planetscale.com/blog/mysql-pagination)
-* Improve search
+* [ ] Paginate properly via indexes (https://planetscale.com/blog/mysql-pagination)
+* [ ] Improve search
   * maybe via MeiliSearch
-* API keys
+* [ ] API keys
   * for easier update automation (eg. GitHub Actions)
+* [ ] Convert the module verifier into an API
