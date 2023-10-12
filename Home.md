@@ -62,11 +62,19 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
   * Approving new versions should include changelog in discord message
   * In-website code preview/diff between last and new version
   * Binary (non nuget) dependencies still cause verification to fail, requiring manual compilation by the reviewer. DLL *must* be uploaded upon module approval so that other modules that depend on it do not fail verification because of missing DLLs
+* [ ] Autogenerate basic docs
+  * Public fields, properties, methods, with their signatures
+  * Configuration files, their scope and default values
+  * Commands? -> not a fan of involving specific modules
+  * Permissions? -> not a fan of involving specific modules
+* [ ] Autogenerate basic warnings
+  * IO access (eg. file access) -> adds tag/warning about the module accessing system resources
+  * HTTP/Socket access -> adds tag/warning about the module accessing network resources
 
 ### Frontend
 * [ ] Download count
   * only for the creator and moderators
-* [ ] Current installation count from ModuleUsageStats
+* ~~Current installation count from ModuleUsageStats~~ no
 * [ ] Ability to star modules (like on GitHub)
 * [ ] "My modules" page
 * [ ] Fix link redirects to exclude the current domain
