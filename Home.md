@@ -54,6 +54,14 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
   * Combined download as ZIP file
 * [ ] Better session store
 * [ ] Module tags
+* [ ] Better verification process
+  * Uploading new versions when the old versions haven't been approved yet
+    * Allow overwriting of versions? Conflicting with approval when uploading while approval is ongoing
+    * Delete unapproved versions? May cause data loss from changelog.
+  * Denying modules should require a reason, which is DMed to the author
+  * Approving new versions should include changelog in discord message
+  * In-website code preview/diff between last and new version
+  * Binary (non nuget) dependencies still cause verification to fail, requiring manual compilation by the reviewer. DLL *must* be uploaded upon module approval so that other modules that depend on it do not fail verification because of missing DLLs
 
 ### Frontend
 * [ ] Download count
@@ -77,6 +85,7 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
 * [ ] "Shopping Cart" sort of thing for downloading modules
   * Deduplicates modules
 * [ ] Moderator comments/warnings for modules (eg. "Violates ToS" or "Users with permissions can run abritrary code")
+* [ ] Ability to show/view module code on website (maybe with diff too, like for verification)
 
 ### Backend
 * [ ] Paginate properly via indexes (https://planetscale.com/blog/mysql-pagination)
@@ -85,3 +94,15 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
 * [ ] API keys
   * for easier update automation (eg. GitHub Actions)
 * [ ] Convert the module verifier into an API
+
+### Runner/Verification
+* [ ] Handle versions
+  * When verifying, only use approved versions of dependencies
+* [ ] Nuget dependencies
+  * Binary dependencies from nuget packages that automatically get installed for verification
+  * Doesn't replace binary dependencies since there are still cases where custom DLLs are allowed
+  * Runner should automatically install nugets for modules
+* [ ] Re-verification
+  * Module updates should cause all modules that depend on the updated module to be re-verified against the latest version
+  * Failures in specific modules should inform the uploader of the new version so they know about new incompatibilities of other modules
+  * Failures in specific modules should inform the author of the depending module so they know about new incompatibilities of the new dependant module version
