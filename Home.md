@@ -70,9 +70,10 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
   * [ ] Show modules in list instead of grid
     * maybe make this toggleable?
 * [ ] Show transitive dependencies
-  * jIf A depends on B, and B depends on C, then A transitively depends on C
+  * If A depends on B, and B depends on C, then A transitively depends on C
   * Walk whole dependency tree, list each dependency only once, merge optional and required of the same dependency into a single required
 * [ ] Download module with dependencies as ZIP file
+  * Maybe Microsoft style with a list of checkboxes of dependencies
 * [ ] Moderator comments/warnings for modules (eg. "Violates ToS" or "Users with permissions can run abritrary code")
 
 ### Backend
