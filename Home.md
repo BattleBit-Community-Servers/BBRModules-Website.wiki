@@ -62,14 +62,6 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
   * Approving new versions should include changelog in discord message
   * In-website code preview/diff between last and new version
   * Binary (non nuget) dependencies still cause verification to fail, requiring manual compilation by the reviewer. DLL *must* be uploaded upon module approval so that other modules that depend on it do not fail verification because of missing DLLs
-* [ ] Autogenerate basic docs
-  * Public fields, properties, methods, with their signatures
-  * Configuration files, their scope and default values
-  * Commands? -> not a fan of involving specific modules
-  * Permissions? -> not a fan of involving specific modules
-* [ ] Autogenerate basic warnings
-  * IO access (eg. file access) -> adds tag/warning about the module accessing system resources
-  * HTTP/Socket access -> adds tag/warning about the module accessing network resources
 * [ ] Admin tools
   * Deleting a user and all their associated data
   * Banning a user -> separate ban table only containing discord id, to comply with GDPR right to erasure
@@ -121,3 +113,11 @@ More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?que
   * Failures in specific modules should inform the author of the depending module so they know about new incompatibilities of the new dependant module version
 * [ ] Installing modules from the runner
   * `install MOTD` downloads and installs MOTD and its required dependencies and lists optional dependencies
+* [ ] Autogenerate basic docs
+  * Public fields, properties, methods, with their signatures
+  * Configuration files, their scope and default values
+  * Commands? -> not a fan of involving specific modules
+  * Permissions? -> not a fan of involving specific modules
+* [ ] Autogenerate basic warnings
+  * IO access (eg. file access) -> adds tag/warning about the module accessing system resources
+  * HTTP/Socket access -> adds tag/warning about the module accessing network resources
