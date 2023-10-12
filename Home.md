@@ -47,8 +47,8 @@ Instead a central framework that does not fracture the website is required.
 More: https://github.com/orgs/BattleBit-Community-Servers/projects/3/views/1?query=is%3Aopen+sort%3Aupdated-desc
 
 ### General
-* Next.js
-* pnpm (npm is slow…)
+* [X] pnpm (npm is slow…)
+* [ ] Swap to Lucia instead of NextAuth
 * [ ] Module packs
   * Ability to link multiple modules together
   * Combined download as ZIP file
