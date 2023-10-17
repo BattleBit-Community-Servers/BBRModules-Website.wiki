@@ -18,6 +18,21 @@ Instead a central framework that does not fracture the website is required.
 * (+) has prebuilt Dockerfile
 * (-) a little more complex
 
+### Remix
+[Remix](https://remix.run/)
+* (+) Server-side rendering (SSR) for improved performance and SEO.
+* (+) Tight integration with React for building dynamic web apps.
+* (+) Powerful routing system for declarative route definition.
+* (+) Data loading on both the server and client.
+* (+) Support for layout components for consistent page structure.
+* (+) Automatic code splitting for faster initial page load.
+* (+) Client-side navigation for smooth transitions between pages.
+* (+) Data fetching hooks like `useEffect` and `useEffectAsync`.
+* (+) Development server and tools for an enhanced developer experience.
+* (+) Support for static site generation (SSG) for even faster performance.
+* (-) Smaller community and ecosystem compared to some other frameworks (subjective).
+* (-) Learning curve for developers new to server-side rendering (SSR) concepts.
+
 ## Hosting
 * Container on own server
   * super simple
